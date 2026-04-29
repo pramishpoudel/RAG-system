@@ -1,0 +1,6 @@
+langchain
+langchain-community
+langchain_text_splitters
+langchain_OpenAI
+langchain_Chroma
+python_dotenv
